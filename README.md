@@ -1,6 +1,6 @@
 # Smart Class Planning Tool for Academic Advising
 
-CPSC 6177 - Software Design & Development  
+CPSC 6177 - Software Design & Development
 Columbus State University | Fall 2026
 
 ## Purpose
